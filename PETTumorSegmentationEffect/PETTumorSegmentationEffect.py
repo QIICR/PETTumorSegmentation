@@ -49,13 +49,13 @@ class PETTumorSegmentationEffectOptions(LabelEffectOptions):
 
     #Save space in the GUI
     self.frame.layout().setSpacing(0)
-    self.frame.layout().setMargin(0)
+    self.frame.layout().setContentsMargins(0, 0, 0, 0)
 
     # refinementBoxesFrame contains the options for how clicks are handled
     self.refinementBoxesFrame = qt.QFrame(self.frame)
     self.refinementBoxesFrame.setLayout(qt.QHBoxLayout())
     self.refinementBoxesFrame.layout().setSpacing(0)
-    self.refinementBoxesFrame.layout().setMargin(0)
+    self.refinementBoxesFrame.layout().setContentsMargins(0, 0, 0, 0)
     self.frame.layout().addWidget(self.refinementBoxesFrame)
 
     #default is global refinement (threshold refinement)
@@ -85,7 +85,7 @@ class PETTumorSegmentationEffectOptions(LabelEffectOptions):
     self.optFrame.setText("Options")
     self.optFrame.setLayout(qt.QVBoxLayout())
     self.optFrame.layout().setSpacing(0)
-    self.optFrame.layout().setMargin(0)
+    self.optFrame.layout().setContentsMargins(0, 0, 0, 0)
     self.optFrame.visible = True
     self.optFrame.collapsed = True
     self.optFrame.collapsedHeight = 0
@@ -99,7 +99,7 @@ class PETTumorSegmentationEffectOptions(LabelEffectOptions):
     self.commonCheckBoxesFrame1 = qt.QFrame(self.optFrame)
     self.commonCheckBoxesFrame1.setLayout(qt.QHBoxLayout())
     self.commonCheckBoxesFrame1.layout().setSpacing(0)
-    self.commonCheckBoxesFrame1.layout().setMargin(0)
+    self.commonCheckBoxesFrame1.layout().setContentsMargins(0, 0, 0, 0)
     self.optFrame.layout().addWidget(self.commonCheckBoxesFrame1)
 
     #top left
@@ -120,7 +120,7 @@ class PETTumorSegmentationEffectOptions(LabelEffectOptions):
     self.commonCheckBoxesFrame2 = qt.QFrame(self.optFrame)
     self.commonCheckBoxesFrame2.setLayout(qt.QHBoxLayout())
     self.commonCheckBoxesFrame2.layout().setSpacing(0)
-    self.commonCheckBoxesFrame2.layout().setMargin(0)
+    self.commonCheckBoxesFrame2.layout().setContentsMargins(0, 0, 0, 0)
     self.optFrame.layout().addWidget(self.commonCheckBoxesFrame2)
 
     #bottom left
@@ -144,7 +144,7 @@ class PETTumorSegmentationEffectOptions(LabelEffectOptions):
     self.advFrame.setText("Advanced")
     self.advFrame.setLayout(qt.QVBoxLayout())
     self.advFrame.layout().setSpacing(0)
-    self.advFrame.layout().setMargin(0)
+    self.advFrame.layout().setContentsMargins(0, 0, 0, 0)
     self.advFrame.visible = True
     self.advFrame.collapsed = True
     self.advFrame.collapsedHeight = 0
